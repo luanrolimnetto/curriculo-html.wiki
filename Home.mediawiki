@@ -1,0 +1,68 @@
+Welcome to the curriculo-html wiki!
+<!doctype html>
+<html lang = "pt - br">
+    <head>
+        <meta charset="utf-8">
+        <meta name "description" content="Currículo Luan Rolim Netto">
+        <link type="text/css" rel="stylesheet" href="estilo. css">
+    <title>LUAN ROLIM NETTO</title>
+    </head>
+    <body>
+        <title> <h1>Luan Rolim Netto</h1></title>
+
+        <h2> <i>CONTATO</i> </h2>
+        <p>  Data de nascimento: 10/10/2002 <br> </p>
+        <p> <h3>Rua: Gonçalves Dias, nº1330, casa,</h3> </p>
+        <p> <h3> Jd. Cerejeiras–Atibaia/SP</h3> </p>
+        <p> <h3>(11) 9 9723-4666</h3><h3>(11) 9 9878-6130 (recado, Paula)</h3><br></p>
+        <p><h3>lurolimnetto@gmail.com</h3> </p><br>
+
+        
+          <p> <h2><i>OBJETIVO</i></h2>
+
+        Trabalhar com programaçâo</p>
+
+
+          <ul><h2><i>CARACTERÍSTICAS</i></h2>
+
+        <li>Comunicativo, dinâmico e organizado;<br></li>
+         <li>Responsável, carismático, pontual. <br></li>
+          </ul>
+
+        <p>  <h2><i>FORMAÇÃO ACADÊMICA</i> </h2>
+
+        Ensino Médio Completo<br> 
+        E.E José Alvim <br>
+        Ano de conclusão: 2020 </p><br>
+
+
+        <p> <h2><i>EXPERIÊNCIA PROFISSIONAL</i> </h2> 
+
+        Empresa: Mixter Atacadista <br>
+        Cargo: Operador de loja <br>
+        Período:Cinco meses  </p><br>
+
+
+         <p><h2><i>ATIVIDADES NÃO FORMALIZADAS </i></h2></p>
+
+       <p><ul>Empresa: Posto Balneário <br>
+        Cargo: Frentista/caixa <br>
+        Período: 01 mês </p><br>
+       <p>Empresa: Posto Balneário 
+        Cargo: Lavadora de carros <br>
+        Período: setembro/2019 até agosto/2021 </p><br>
+       <p> Empresa: Autônoma 
+        Cargo: Diarista <br>
+        Período: 03 meses </p><br></ul>
+
+<ul>
+          <p><h2><i>EXTRACURRICULARES</i> </h2></p>
+
+        EXCEL AVANÇADO -- 100h Prepara Cursos Atibaia<br> 
+        Concluído em novembro de 2021 Módulos: Word, Excel, Excel Avançado I e II e Power Point.<br>
+        HTML5 -- 6,5hs Udemy<br>
+</ul>      
+        
+        
+    </body>
+</html>
